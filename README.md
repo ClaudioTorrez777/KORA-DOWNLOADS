@@ -6,7 +6,7 @@ Diseñado para ofrecer una experiencia de reproducción enfocada en **audio Hi-F
 
 ## Descargar
 
-**Última versión: `v1.5.0`**
+**Última versión: `v1.6.4`**
 
 [![Descargar APK](https://img.shields.io/badge/Descargar-APK-2ea44f?style=for-the-badge\&logo=android\&logoColor=white)](https://github.com/ClaudioTorrez777/KORA-DOWNLOADS/releases/latest)   Da click aqui
 
@@ -29,6 +29,16 @@ Diseñado para ofrecer una experiencia de reproducción enfocada en **audio Hi-F
 * 🎨 Interfaz limpia e intuitiva
 
 ## Versiones
+
+### `v1.6.4`
+
+* 🧩 Nuevo Inicio en mosaico: la pantalla de Inicio se rediseñó con un diseño de mosaico más visual para explorar tu música.
+* 🔲 Accesos de "Tu música" en 2×2: en el teléfono, los 4 botones van en una cuadrícula con el ícono al lado, el número y la etiqueta completos. En horizontal y tablet se apilan en una columna, sin texto cortado.
+* 🎨 Fondo con el color de la portada: el reproductor toma el tono de la portada en ambos modos. En oscuro se ve intenso y profundo; en claro, vivo y saturado, con rojos que ya no tiran a naranja.
+* 🌗 Mejor contraste: el texto se elige según el fondo para que siempre se lea bien, y la portada se separa con una sombra sutil cuando su color se parece al fondo.
+* 🖼️ Portada más grande: la carátula ocupa más espacio y se redujo el hueco vacío entre la portada y el título.
+* 📏 Título con espacio fijo de dos líneas: los nombres largos ya no se cortan, y el artista, álbum y formato quedan siempre a la misma altura, justo encima de la barra de progreso. Los controles nunca se mueven al cambiar de canción.
+* ❤️ Favorito relleno: al marcar una canción como favorita, el corazón ahora se rellena en lugar de cambiar solo el contorno.
 
 ### `v1.5.0`
 * ❤️ Favoritos en la barra de navegación: la barra ahora muestra Inicio, Biblioteca, Playlists y Favoritos para acceder a tus canciones favoritas con un solo toque.
