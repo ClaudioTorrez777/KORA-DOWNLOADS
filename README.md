@@ -39,6 +39,11 @@ Diseñado para ofrecer una experiencia de reproducción enfocada en **audio Hi-F
 * 🖼️ Portada más grande: la carátula ocupa más espacio y se redujo el hueco vacío entre la portada y el título.
 * 📏 Título con espacio fijo de dos líneas: los nombres largos ya no se cortan, y el artista, álbum y formato quedan siempre a la misma altura, justo encima de la barra de progreso. Los controles nunca se mueven al cambiar de canción.
 * ❤️ Favorito relleno: al marcar una canción como favorita, el corazón ahora se rellena en lugar de cambiar solo el contorno.
+* 🏷️ Canciones multigénero: una canción con varios géneros (por ejemplo "Rock; Pop") ahora aparece en cada uno de ellos, y el filtro por género la encuentra en cualquiera. Los géneros múltiples de los archivos FLAC ahora se leen completos.
+* 👆 Reproductor que sigue tu dedo: al abrir o cerrar el reproductor desde el mini reproductor, el panel continúa a la misma velocidad del gesto al soltar, la portada ya no se adelanta al panel al arrastrar y cerrar con un toque responde al instante.
+* ✨ Nuevo ícono de la app: la K de Kora más grande, con ondas de sonido concéntricas de fondo. Incluye ícono adaptativo y versión monocromática para los íconos temáticos de Android.
+* 🚀 Arranque más rápido: se quitó el logo de la pantalla de carga. Ahora Kora usa la pantalla de inicio estándar de Android, con el ícono sobre fondo oscuro, y entra directo sin la espera mínima que había antes.
+* 🧪 Más pruebas automáticas: se alcanzó un total de 100 pruebas.
 
 ### `v1.5.0`
 * ❤️ Favoritos en la barra de navegación: la barra ahora muestra Inicio, Biblioteca, Playlists y Favoritos para acceder a tus canciones favoritas con un solo toque.
