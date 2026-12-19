@@ -6,7 +6,7 @@ Diseñado para ofrecer una experiencia de reproducción enfocada en **audio Hi-F
 
 ## Descargar
 
-**Última versión: `v1.6.4`**
+**Última versión: `v1.7.0`**
 
 [![Descargar APK](https://img.shields.io/badge/Descargar-APK-2ea44f?style=for-the-badge\&logo=android\&logoColor=white)](https://github.com/ClaudioTorrez777/KORA-DOWNLOADS/releases/latest)   Da click aqui
 
@@ -29,6 +29,24 @@ Diseñado para ofrecer una experiencia de reproducción enfocada en **audio Hi-F
 * 🎨 Interfaz limpia e intuitiva
 
 ## Versiones
+
+### `v1.7.0`
+
+* 🦀 Nuevo motor de sonido en Rust: Kora ahora decodifica y procesa el audio con un motor propio, más preciso y eficiente, pensado para música de alta calidad.
+* 🎚️ Audio en alta resolución sin recortes: los archivos de 24 bits ya no se reducen a 16 bits durante la reproducción.
+* 🔗 Reproducción sin cortes: las canciones con la misma frecuencia de muestreo pasan de una a otra sin silencio entre ellas, ideal para álbumes en vivo y conceptuales.
+* 💿 Soporte para DSD: los archivos DSD ahora se reproducen, convertidos a PCM.
+* 🎛️ Ecualizador nuevo: ajusta el sonido moviendo puntos sobre una curva, con un perfil distinto para cada salida de audio (bocina, audífonos con cable o Bluetooth).
+* 🎧 Perfiles de AutoEq: importa ajustes de ecualización hechos para tu modelo de audífonos.
+* 💾 El ecualizador recuerda tus ajustes: los ajustes personalizados ya no se pierden al reiniciar la app.
+* 🏷️ Indicador «Directo» correcto: solo aparece cuando el audio llega sin procesar, no cuando el ecualizador está encendido.
+* 🔊 Volumen parejo: iguala el volumen por canción o por álbum para no subir y bajar el volumen a cada rato. Se activa en Ajustes y viene apagado.
+* 〰️ Barra de progreso con forma de onda: elige en Ajustes entre la barra clásica o una que dibuja el volumen de la canción, para ver dónde está el estribillo o el solo y saltar ahí.
+* ⚡ Biblioteca al instante: tu música aparece en cuanto abres Kora, y después solo se leen los archivos nuevos o cambiados, sin volver a escanear todo.
+* 🚫 Sin audios de WhatsApp: las notas de voz y los archivos .opus de WhatsApp ya no aparecen en tu biblioteca.
+* 📜 Barra de desplazamiento rápido: arrastra la barrita de la derecha para moverte por listas largas, con una etiqueta que muestra la letra, el año, la duración o la fecha según el orden elegido.
+* 📱 Requiere Android 8 o superior.
+* 🧪 Más pruebas automáticas: 103 pruebas de la app y 10 nuevas del motor en Rust, 113 en total.
 
 ### `v1.6.4`
 
